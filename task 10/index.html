@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои финансы </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Мои финансы</h1>
+
+        <div id="status" class="status">Загрузка данных...</div>
+
+        <div id="content" style="display: none;">
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="filter-type">Тип:</label>
+                    <select id="filter-type">
+                        <option value="all">Все</option>
+                        <option value="income">Доход</option>
+                        <option value="expense">Расход</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-category">Категория:</label>
+                    <select id="filter-category">
+                        <option value="all">Все</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-date-from">Дата от:</label>
+                    <input type="date" id="filter-date-from">
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-date-to">Дата до:</label>
+                    <input type="date" id="filter-date-to">
+                </div>
+
+                <button id="reset-btn" class="reset-btn">Сбросить</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th data-sort="date">Дата <span class="sort-icon" id="sort-date">▼</span></th>
+                            <th data-sort="type">Тип <span class="sort-icon" id="sort-type"></span></th>
+                            <th data-sort="category">Категория <span class="sort-icon" id="sort-category"></span></th>
+                            <th data-sort="description">Описание <span class="sort-icon" id="sort-description"></span></th>
+                            <th data-sort="amount">Сумма <span class="sort-icon" id="sort-amount"></span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="summary" id="summary">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
