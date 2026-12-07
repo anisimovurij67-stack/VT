@@ -1,0 +1,89 @@
+/* Базовые стили страницы и шрифт для основного текста */
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #222222;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Оформление заголовка h2 */
+h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    text-align: center;
+    color: #1a56db; /* Другой цвет текста для заголовка */
+}
+
+/* Выделение слова UX внутри заголовка */
+h2 > span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Оформление абзаца */
+p {
+    font-size: 20px;
+}
+
+/* Единое оформление для всех кнопок */
+.button {
+    border-radius: 8px;
+    padding: 10px 30px; /* сверху/снизу 10px, слева/справа 30px */
+    border: none;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    margin: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* Отступ между иконкой и текстом кнопки */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Выравнивание иконки внутри кнопки */
+.button .material-symbols-outlined {
+    font-size: 20px;
+}
+
+/* Фон для каждой нечетной кнопки */
+.button:nth-of-type(odd) {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+/* Фон для каждой четной кнопки */
+.button:nth-of-type(even) {
+    background-color: #fde68a;
+    color: #78350f;
+}
+
+/* Первой кнопке — отличный от других фон (идет после odd/even, чтобы перебить их цвет) */
+.button:first-of-type {
+    background-color: #86efac;
+    color: #14532d;
+}
+
+/* Последней кнопке — тень */
+.button:last-of-type {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* Каждой 3-й кнопке — нижняя и правая границы */
+.button:nth-of-type(3n) {
+    border-bottom: 3px solid #1e293b;
+    border-right: 3px solid #1e293b;
+}
+
+/* Анимация смены цвета при наведении для четных кнопок */
+.button:nth-of-type(even):hover {
+    background-color: #f59e0b;
+    color: #ffffff;
+}
+
+/* Анимация увеличения при наведении для нечетных кнопок */
+.button:nth-of-type(odd):hover {
+    transform: scale(1.1);
+}
